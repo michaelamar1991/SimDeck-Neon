@@ -1,0 +1,1884 @@
+{
+  "Mappings": [
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_IGN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 75,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_START",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 79,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_PITLIM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 66,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_HAZARD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 222,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_PITS",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 191,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_LIGHTS",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 76,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_FLASH",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 71,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_WIPER",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 104,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_DRS",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 86,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_REPLAY",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 85,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_TC_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 90,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_TC_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 88,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_ABS_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 188,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_ABS_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 190,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_HUD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 220,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_BB_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 219,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_BB_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 221,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_TRB_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 189,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_TRB_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 187,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_PAUSE",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 27,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_FOV_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 54,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_FOV_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 55,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_CAM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 112,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_FWD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 56,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_BACK",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 57,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_TILT_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 33,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 36,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_DOWN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 35,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_TILT_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 34,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_LEFT",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 100,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_RIGHT",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 102,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AC_SEAT_RESET",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 45,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_IGN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 73,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_START",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 83,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_PITLIM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 80,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_HAZARD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 74,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_LIGHTS",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 76,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_IND_L",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 81,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_IND_R",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 87,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_WIPER",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 67,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_FLASH",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 70,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_TC_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 68,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_TC_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 65,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_ABS_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 78,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_ABS_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 66,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_HUD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 72,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": true
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_BB_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 221,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_BB_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 219,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_MODE",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 84,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_LOOKBK",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 89,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_PAUSE",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 27,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_CAM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 112,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_FWD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 104,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_BACK",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 98,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_TILT_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 105,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 103,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_DOWN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 97,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_TILT_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 99,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_LEFT",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 100,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_RIGHT",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 102,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_SEAT_RESET",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 101,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_IGN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 55,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_START",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 83,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_PITLIM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 80,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_PITREQ",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 79,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_RESET",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 82,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_LIGHTS",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 76,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_WIPER",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 87,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_DRS",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 88,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_LOOKBK",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 66,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_ICM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 77,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_TC_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 90,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_TC_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 86,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_ABS_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 188,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_ABS_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 190,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_HUD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 72,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_BB_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 219,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_BB_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 221,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_ARB_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 186,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_ARB_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 222,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_PAUSE",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 73,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_FOV_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 189,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_FOV_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 187,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_CAM",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 56,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_FWD",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 104,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_BACK",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 98,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_TILT_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 105,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_UP",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 103,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_DOWN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 97,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_TILT_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 99,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_LEFT",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 100,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_RIGHT",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 102,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_AMS2_SEAT_RESET",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 101,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    },
+    {
+      "CanRemoveKey": false,
+      "DynamicButtonAction": {
+        "Triggers": [
+          {
+            "Trigger": "GraphicalDashPlugin.SimDeck_EVO_WIPER_DN",
+            "PressType": 0
+          }
+        ]
+      },
+      "KeyCodes": [
+        {
+          "KeyCode": 71,
+          "Win": false,
+          "Ctrl": false,
+          "Alt": false,
+          "Shift": false
+        }
+      ]
+    }
+  ]
+}
