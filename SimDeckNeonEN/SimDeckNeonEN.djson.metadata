@@ -1,0 +1,29 @@
+{
+  "SettingsBuilder": {
+    "Settings": [],
+    "IsEditMode": false,
+    "Prefix": null
+  },
+  "ScreenCount": 1.0,
+  "InGameScreensIndexs": [
+    0
+  ],
+  "IdleScreensIndexs": [
+    0
+  ],
+  "MainPreviewIndex": 0,
+  "IsOverlay": false,
+  "OverlaySizeWarning": true,
+  "MetadataVersion": 2.0,
+  "EnableOnDashboardMessaging": false,
+  "PitScreensIndexs": [],
+  "PreferredTouchMode": 0,
+  "SimHubVersion": "9.12.7",
+  "Category": "Button Box",
+  "Title": "SimDeck Neon (EN)",
+  "Description": "SimDeck Neon (1280x800) for Assetto Corsa, AC EVO and AMS2. Follows the selected SimHub game and supports manual tabs.",
+  "Author": "michaelamar1991",
+  "Width": 1280.0,
+  "Height": 800.0,
+  "DashboardVersion": ""
+}
