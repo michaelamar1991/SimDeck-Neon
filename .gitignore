@@ -1,0 +1,12 @@
+/Backups/
+/EVO Controls/Build/
+/EVO Controls/ManualWipers/
+__MACOSX/
+.DS_Store
+Thumbs.db
+*.sav
+*.keyboardinputconfiguration
+*.assistpresetsave
+*.racingsettingsassistpreset
+*.log
+*.exe
